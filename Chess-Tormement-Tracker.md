@@ -35,28 +35,32 @@ I showed the stakeholder the design the stakeholder liked the design and gave me
 ***
 # 15 -  17 June
 ## **What I did**
-
+I made all the Gui elements of my program now using Netbeans Gui builder.
 
 ##Stakeholder Feedback/Meeting
-
+Stakeholder what the UI looked like and suggested some ideas.
 
 Feedback #1
-
+Instead of a save Button start button could be the save button on home page.
 
 Feedback #2
+Next round button could be the save button on each round page.
+
+Feedback #3
+Add a past games button on the home screen.
 
 ## Trialing/Improvements
-Make a note of which parts were improved by changing them to suit your stakeholder feedback
 
 Improvement #1
+I removed the save button and am now making the start button the Save button the the home screen.
 
+Improvement #2
+I removed the save button on each round and made the next round button the save button.
 
-Testing # 1
+Improvement #3
+Added a past games button on home screen which will just read past files and show the view past game infomation.
 
-## Bug Fixes
-
-Bug fix #1
-
+## UPDATE IMAGES
 
 
 # 20 -  22 June
