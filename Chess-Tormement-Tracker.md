@@ -67,28 +67,35 @@ Added a past games button on home screen which will just read past files and sho
 # 20 -  22 June
 ## **What I did**
 
+I started coding my project started out with the player class, and made all the variables within that class.
+
 ## Stakeholder Feedback/Meeting
 
+Me and the stakeholder had a meeting on the final features they wanted in the application before I completed the player class varibles.
 
 Feedback #1
 
+Add chess game duration. 
 
 Feedback #2
+
+Add number of moves till victory veriable.
 
 ## Trialing/Improvements
 Make a note of which parts were improved by changing them to suit your stakeholder feedback
 
 Improvement #1
+Added chess game duration veriable.
+
+Improvement #2
+Added number of moves till victory veriable.
 
 
 Testing # 1
 
-## Bug Fixes
+All veribles seemed to not cause any errors and were all the right format.
 
-
-Bug fix #1
-
-
+## UPDATE IMAGES
 
 
 # 24 -  29 June
