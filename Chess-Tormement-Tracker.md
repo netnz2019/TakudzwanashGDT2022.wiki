@@ -45,7 +45,7 @@ Feedback #1
 
 Feedback #2
 
-##Trialing/Improvements
+## Trialing/Improvements
 Make a note of which parts were improved by changing them to suit your stakeholder feedback
 
 Improvement #1
@@ -53,7 +53,7 @@ Improvement #1
 
 Testing # 1
 
-##Bug Fixes
+## Bug Fixes
 
 Bug fix #1
 
@@ -62,7 +62,7 @@ Bug fix #1
 # 20 -  22 June
 ## **What I did**
 
-##Stakeholder Feedback/Meeting
+## Stakeholder Feedback/Meeting
 
 
 Feedback #1
@@ -70,7 +70,7 @@ Feedback #1
 
 Feedback #2
 
-##Trialing/Improvements
+## Trialing/Improvements
 Make a note of which parts were improved by changing them to suit your stakeholder feedback
 
 Improvement #1
@@ -78,7 +78,7 @@ Improvement #1
 
 Testing # 1
 
-##Bug Fixes
+## Bug Fixes
 
 
 Bug fix #1
@@ -89,7 +89,7 @@ Bug fix #1
 # 24 -  29 June
 ## **What I did**
 
-##Stakeholder Feedback/Meeting
+## Stakeholder Feedback/Meeting
 
 
 Feedback #1
@@ -97,7 +97,7 @@ Feedback #1
 
 Feedback #2
 
-Trialing/Improvements
+## Trialing/Improvements
 Make a note of which parts were improved by changing them to suit your stakeholder feedback
 
 Improvement #1
@@ -105,7 +105,7 @@ Improvement #1
 
 Testing # 1
 
-##Bug Fixes
+## Bug Fixes
 
 
 Bug fix #1
@@ -115,7 +115,7 @@ Bug fix #1
 # 1 - 6 July
 ## **What I did**
 
-##Stakeholder Feedback/Meeting
+## Stakeholder Feedback/Meeting
 
 
 Feedback #1
@@ -123,7 +123,7 @@ Feedback #1
 
 Feedback #2
 
-##Trialing/Improvements
+## Trialing/Improvements
 Make a note of which parts were improved by changing them to suit your stakeholder feedback
 
 Improvement #1
@@ -131,7 +131,7 @@ Improvement #1
 
 Testing # 1
 
-##Bug Fixes
+## Bug Fixes
 
 
 Bug fix #1
@@ -147,7 +147,7 @@ Bug fix #1
 # 18 - 21 July
 ## **What I did**
 
-##Stakeholder Feedback/Meeting
+## Stakeholder Feedback/Meeting
 
 
 Feedback #1
@@ -155,7 +155,7 @@ Feedback #1
 
 Feedback #2
 
-##Trialing/Improvements
+## Trialing/Improvements
 Make a note of which parts were improved by changing them to suit your stakeholder feedback
 
 Improvement #1
@@ -163,7 +163,7 @@ Improvement #1
 
 Testing # 1
 
-##Bug Fixes
+## Bug Fixes
 
 
 Bug fix #1
@@ -173,7 +173,7 @@ Bug fix #1
 # 25 - 27 July
 ## **What I did**
 
-##Stakeholder Feedback/Meeting
+## Stakeholder Feedback/Meeting
 
 
 Feedback #1
@@ -181,7 +181,7 @@ Feedback #1
 
 Feedback #2
 
-##Trialing/Improvements
+## Trialing/Improvements
 Make a note of which parts were improved by changing them to suit your stakeholder feedback
 
 Improvement #1
@@ -189,7 +189,7 @@ Improvement #1
 
 Testing # 1
 
-##Bug Fixes
+## Bug Fixes
 
 
 Bug fix #1
@@ -213,7 +213,7 @@ Feedback #1
 
 Feedback #2
 
-##Trialing/Improvements
+## Trialing/Improvements
 Make a note of which parts were improved by changing them to suit your stakeholder feedback
 
 Improvement #1
@@ -221,7 +221,7 @@ Improvement #1
 
 Testing # 1
 
-##Bug Fixes
+## Bug Fixes
 
 
 Bug fix #1
@@ -232,7 +232,7 @@ Bug fix #1
 # 11 Aug
 ## **What I did**
 
-##Stakeholder Feedback/Meeting
+## Stakeholder Feedback/Meeting
 
 
 Feedback #1
@@ -240,7 +240,7 @@ Feedback #1
 
 Feedback #2
 
-##Trialing/Improvements
+## Trialing/Improvements
 Make a note of which parts were improved by changing them to suit your stakeholder feedback
 
 Improvement #1
@@ -248,7 +248,7 @@ Improvement #1
 
 Testing # 1
 
-##Bug Fixes
+## Bug Fixes
 
 
 Bug fix #1
@@ -259,14 +259,14 @@ Bug fix #1
 # 12 Aug
 ## **What I did**
 
-##Stakeholder Feedback/Meeting
+## Stakeholder Feedback/Meeting
 
 
 Feedback #1
 
 Feedback #2
 
-##Trialing/Improvements
+## Trialing/Improvements
 Make a note of which parts were improved by changing them to suit your stakeholder feedback
 
 
@@ -276,7 +276,7 @@ Improvement #1
 Testing # 1
 
 
-##Bug Fix
+## Bug Fix
 
 Bug fix #1
 
