@@ -35,9 +35,10 @@ I showed the stakeholder the design the stakeholder liked the design and gave me
 ***
 # 15 -  17 June
 ## **What I did**
+
 I made all the Gui elements of my program now using Netbeans Gui builder.
 
-##Stakeholder Feedback/Meeting
+## Stakeholder Feedback/Meeting
 Stakeholder what the UI looked like and suggested some ideas.
 
 Feedback #1
