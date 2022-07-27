@@ -141,6 +141,26 @@ Bug fix #1
 # 9 - 11 July
 ## **What I did**
 
+## Stakeholder Feedback/Meeting
+
+
+Feedback #1
+
+
+Feedback #2
+
+## Trialing/Improvements
+Make a note of which parts were improved by changing them to suit your stakeholder feedback
+
+Improvement #1
+
+
+Testing # 1
+
+## Bug Fixes
+
+
+Bug fix #1
 
 
 
