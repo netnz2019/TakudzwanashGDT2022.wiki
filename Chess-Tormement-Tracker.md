@@ -64,6 +64,9 @@ Improvement #3
 Added a past games button on home screen which will just read past files and show the view past game infomation.
 
 ## UPDATE IMAGES
+![image](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Screenshot%202022-08-04%20201813.png)
+![home](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Homepage.png)
+![page1](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/round1.png)
 
 
 # 20 -  22 June
