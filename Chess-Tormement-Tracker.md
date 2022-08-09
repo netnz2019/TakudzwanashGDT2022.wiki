@@ -23,7 +23,7 @@ Had a meeting with stake holder and about the program, stake holder agreed with 
 
 I sketched out what the program would look like and how it would function.
 
-![IMG_0619.HEIC](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/IMG_0619.HEIC)
+![IMG_0619.HEIC](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/IMG_0619_(1).jpg)
 ![IMG_0620.HEIC](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/IMG_0620.HEIC)
 
 ## Stakeholder Feedback/Meeting
