@@ -15,6 +15,8 @@ I had a meeting with my stakeholder about my bref.
 
 Had a meeting with stake holder and about the program, stake holder agreed with the bref of the program and gave me the go ahead to begin sketching out what the application should look like.
 
+![](Meetingandbref.png)
+
 ***
 # 1st - 7 June
 ## **What I did**
