@@ -101,6 +101,8 @@ Testing # 1
 All veribles seemed to not cause any errors and were all the right format.
 
 ## UPDATE IMAGES
+![step1](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Screenshot%202022-07-27%20212913.png)
+![step2](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Screenshot%202022-07-27%20213805.png)
 
 
 # 24 -  29 June
