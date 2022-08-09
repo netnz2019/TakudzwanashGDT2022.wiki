@@ -23,8 +23,8 @@ Had a meeting with stake holder and about the program, stake holder agreed with 
 
 I sketched out what the program would look like and how it would function.
 
-![IMG_0619.HEIC](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/IMG_0619_(1).jpg)
-![IMG_0620.HEIC](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/IMG_0620.HEIC)
+![IMG_0619.HEIC](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/IMG_0619_1_3_20resized.jpg)
+![IMG_0620.HEIC](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/IMG_0620_20resized.jpg)
 
 ## Stakeholder Feedback/Meeting
 I showed the stakeholder the design the stakeholder liked the design and gave me the go ahead but had some feedback, stake holder suggested I add a save button after every round so she is confident that every round is saved, stakeholder also suggested I add a past Tormement button at the start page instead of just at the end of each tormement. 
