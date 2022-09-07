@@ -107,8 +107,11 @@ All veribles seemed to not cause any errors and were all the right format.
 
 # 24 -  29 June
 ## **What I did**
+First Round updates
 
 ## Stakeholder Feedback/Meeting
+had a meeting with stakeholder to change the way the rounds worked, we agreed to change it from having 3 different rounds to just having 1 jframe for the whole game so all the rounds being in 1 jframe
+
 
 
 Feedback #1
@@ -129,6 +132,9 @@ Testing # 1
 
 Bug fix #1
 
+## Update Images
+![idk](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/howitworks.jpg)
+![stuff](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/newdesign.jpg)
 
 
 # 1 - 6 July
