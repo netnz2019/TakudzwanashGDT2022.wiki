@@ -113,24 +113,16 @@ First Round updates
 had a meeting with stakeholder to change the way the rounds worked, we agreed to change it from having 3 different rounds to just having 1 jframe for the whole game so all the rounds being in 1 jframe
 
 
-
 Feedback #1
+The stakeholder believes all the rounds in 1 jframe would make it easier for to navigate through the program
 
-
-Feedback #2
 
 ## Trialing/Improvements
 Make a note of which parts were improved by changing them to suit your stakeholder feedback
 
 Improvement #1
+all the rounds in 1 jframe
 
-
-Testing # 1
-
-## Bug Fixes
-
-
-Bug fix #1
 
 ## Update Images
 ![idk](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/howitworks.jpg)
@@ -140,31 +132,31 @@ Bug fix #1
 # 1 - 6 July
 ## **What I did**
 
+I worked on making the the GUI of the main round Jframe, I made everything using Jtextfields to hold the spots each players were at.
+
 ## Stakeholder Feedback/Meeting
 
+I showed the stakeholder the design of my main round Jframe and the stakeholder liked it but felt it could be more user friendly.
 
 Feedback #1
-
-
-Feedback #2
+could be more user friendly stakeholder was confused on how they'd be able to elimate players and pick the winner the each session round.
 
 ## Trialing/Improvements
 Make a note of which parts were improved by changing them to suit your stakeholder feedback
 
 Improvement #1
+I decided I could portentally change the Jfieldtext for Jfieldtext fields to Jbuttons instead so that when the stakeholder presses the button it would act as a finate state autoamata and when the button was pressed the player who button was pressed would be the winner. 
 
 
-Testing # 1
+## UPDATE IMAGES
 
-## Bug Fixes
-
-
-Bug fix #1
+![Jtext](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Jtext.png)
 
 
 
 # 9 - 11 July
 ## **What I did**
+
 
 ## Stakeholder Feedback/Meeting
 
