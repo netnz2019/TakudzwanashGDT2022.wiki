@@ -93,7 +93,7 @@ Improvement #1
 Added chess game duration veriable.
 
 Improvement #2
-Added number of moves till victory veriable.
+Added number of moves till victory variable.
 
 
 Testing # 1
