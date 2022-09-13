@@ -179,6 +179,8 @@ ERRORS #3
 Bug fix #1
 Player Class wasn't set to Serilized so the file couldnt save and thats why I kept getting those errors, but once I changed it the errors went away and the program ran
 
+![ERROR FIX](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Screen%20Shot%202022-09-05%20at%208.26.34%20PM.png)
+
 
 
 # 18 - 21 July
