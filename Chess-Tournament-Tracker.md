@@ -168,21 +168,16 @@ ERRORS #1
 
 
 ERRORS #2
+![ERROR](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Error_2.png)
 
+ERRORS #3
+![ERROR](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Error_3.png)
 
-
-## Trialing/Improvements
-Make a note of which parts were improved by changing them to suit your stakeholder feedback
-
-Improvement #1
-
-
-Testing # 1
 
 ## Bug Fixes
 
-
 Bug fix #1
+Player Class wasn't set to Serilized so the file couldnt save and thats why I kept getting those errors, but once I changed it the errors went away and the program ran
 
 
 
@@ -342,6 +337,3 @@ Testing # 1
 ## Bug Fix
 
 Bug fix #1
-
-
-
