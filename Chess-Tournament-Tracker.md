@@ -157,14 +157,19 @@ I decided I could portentally change the Jfieldtext for Jfieldtext fields to Jbu
 # 9 - 11 July
 ## **What I did**
 
+I started programming the home page, I added an arraylist called play and added user inputs of the contestents into that array list after this I made a serilized file where this arraylist would be saved to be accessed by the maingame jframe.
 
 ## Stakeholder Feedback/Meeting
 
+NO MEETING THIS WEEK...
 
-Feedback #1
+ERRORS #1
+![ERROR](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Error_1.png)
 
 
-Feedback #2
+ERRORS #2
+
+
 
 ## Trialing/Improvements
 Make a note of which parts were improved by changing them to suit your stakeholder feedback
