@@ -159,6 +159,8 @@ I decided I could portentally change the Jfieldtext for Jfieldtext fields to Jbu
 
 I started programming the home page, I added an arraylist called play and added user inputs of the contestents into that array list after this I made a serilized file where this arraylist would be saved to be accessed by the maingame jframe.
 
+![HOME](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Homepage.png)
+
 ## Stakeholder Feedback/Meeting
 
 NO MEETING THIS WEEK...
