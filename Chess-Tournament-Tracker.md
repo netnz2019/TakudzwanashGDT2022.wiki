@@ -190,64 +190,58 @@ Player Class wasn't set to Serilized so the file couldnt save and thats why I ke
 # 18 - 21 July
 ## **What I did**
 
+I decided to change from having 4 different Jframes to just using Cardlayout so they all on the same jframe form so that it would make it easier to access files and lists from other Classes like player and home frame.
+
 ## Stakeholder Feedback/Meeting
 
+Talked to stakeholder about the change, stake holder agreed with the change because it made the program load the next Jframe better then before.
 
-Feedback #1
-
-
-Feedback #2
 
 ## Trialing/Improvements
 Make a note of which parts were improved by changing them to suit your stakeholder feedback
 
 Improvement #1
+Changed into CardLayout
 
+## UPDATE IMAGES
+![CARD](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Card_1.png)
 
-Testing # 1
-
-## Bug Fixes
-
-
-Bug fix #1
 
 
 
 # 25 - 27 July
 ## **What I did**
 
+I started working on the Cardlayout stuff making the 1 jframe form then after that I added Jpanels and named each Jpanel according to what I was using for.
+
 ## Stakeholder Feedback/Meeting
 
+Talked about the progress for the program and wether it would be done before the chess tourament ended.
 
-Feedback #1
-
-
-Feedback #2
 
 ## Trialing/Improvements
 Make a note of which parts were improved by changing them to suit your stakeholder feedback
 
 Improvement #1
+Using CardLayout
 
-
-Testing # 1
-
-## Bug Fixes
-
-
-Bug fix #1
-
+## UPDATE IMAGES
+![card'](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Card_2.png)
 
 
 
 # 1 - 5 Aug
 ## **What I did**
 
+I transfered all the stuff from my past Jframes into this new Cardlayout frame and I transfered all my code and did some testing to see if everything still worked perfectly.
+
 ## Stakeholder Feedback/Meeting
 
+I showed the stakeholder the final look after the switch, the stakeholder liked it and encoruged me to keep programming and finish the program.
 
 Feedback #1
 
+Screen sizing the screen was to big it looked unsemtrical.
 
 Feedback #2
 
@@ -256,13 +250,16 @@ Make a note of which parts were improved by changing them to suit your stakehold
 
 Improvement #1
 
+fixed the unsemetical screen szing of the program.
 
 Testing # 1
 
-## Bug Fixes
+ran program to see it would still do what it was meant to do.
 
-
-Bug fix #1
+## UPDATE IMAGES
+![](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Card_4.png)
+![CARD](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Card_6.png)
+![CCARD](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Card_7.png)
 
 
 
