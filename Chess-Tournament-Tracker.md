@@ -183,6 +183,8 @@ Player Class wasn't set to Serilized so the file couldnt save and thats why I ke
 
 ![ERROR FIX](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Screen%20Shot%202022-09-05%20at%208.26.34%20PM.png)
 
+## KANBAN UPDATE
+![idk](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Screenshot%202022-08-04%20201900.png)
 
 
 # 18 - 21 July
