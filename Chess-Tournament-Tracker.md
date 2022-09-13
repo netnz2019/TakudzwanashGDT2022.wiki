@@ -266,26 +266,16 @@ ran program to see it would still do what it was meant to do.
 # 8 - 10 Aug
 ## **What I did**
 
-## Stakeholder Feedback/Meeting
+I finished Cardlayout stuff and started, serillized file reading and saving for the main game
+
+![work](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Card_5.png)
 
 
-Feedback #1
+## UPDATE IMAGES
 
+I got the file opening working.
 
-Feedback #2
-
-## Trialing/Improvements
-Make a note of which parts were improved by changing them to suit your stakeholder feedback
-
-Improvement #1
-
-
-Testing # 1
-
-## Bug Fixes
-
-
-Bug fix #1
+![yyyyy](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/WOOORKK.png)
 
 
 
