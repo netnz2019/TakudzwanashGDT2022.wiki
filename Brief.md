@@ -1,6 +1,6 @@
 # The Brief
 
-## context
+## Context
 The CAS chess tournament crew were in need of a new way to hold, its annual chess tournament infomation, instead of holding the infomation on a white board they requested a program that would hold each tournament's infomation, information like contestants, winners,second places,
 dates.
 
@@ -10,7 +10,7 @@ dates.
 The CAS Chess tournament application holds the schools chess tournament infomation, infomation like the contestants of the tournament, date of the tournament, winner of the tournament, second place winner of the tournament, and the ablity to load past tournaments. The application take this data and save it as a text file and reads from it and display it as a gui. The tournament runs with a row of 4 buttons on each the left and the right side, this 4 buttons on either side split the 8 contestants into 2 groups and that would be considered round 1, getting closer to the middle there are 4 buttons 2 on the right and 2 on the left side this would be considered round 2, in the dead centre of the page there are 2 buttons on either side, these buttons are considered the round 3 buttons and are the final round. everybutton within the game holds are players name and when a button is pressed the players moves on to the next round so in case moves on to the next button round. 
 
 
-## Data
+# Data
 
 
 ## **Inputs** 
