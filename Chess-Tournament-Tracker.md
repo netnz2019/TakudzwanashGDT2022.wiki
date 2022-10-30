@@ -3,7 +3,8 @@
 
 ## Brief
 
-Chess Tournament Tracker is an application that allows the shareholder to enter data from chess games like who won, how many wins player has and other stat in game like (number of moves till victory, duration of match) The application will take this data and save it as a text file read from it and display it as a gui.
+The CAS chess tournament crew were in need of a new way to hold, its annual chess tournament infomation, instead of holding the infomation on a white board they requested a program that would hold each tournament's infomation, information like contestants, winners,second places, dates. [Extended Version](https://github.com/netnz2019/TakudzwanashGDT2022/wiki/Brief)
+
 
 ***
 # 29th - 30th May
