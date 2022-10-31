@@ -12,11 +12,7 @@ Within my program (CAS Chess Tournament) I used the implication of usability, in
 So overall I made my program more usable by following the four bullet points above by:
 * being consistant making my main aspects of my program have buttons to keep the button theme within the whole program.
 * by making keeping the program simple, making buttons easy to naviagate.
-*  
-
-
-For each point say if the thing you did was effective or not and why (i.e. reasons)
-
+* by making it easy to fix common mistakes that may have been inputted in the program.
 
 
 ## **Aesthetics**
