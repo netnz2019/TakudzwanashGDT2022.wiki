@@ -1,18 +1,16 @@
 # Relevant Implications
 
 ## **Usability**
--list why this important using bullet points (You need a few)
-* Usability is important because: 
-* Usability is important because: 
-* Usability is important because: 
-* Usability is important because: 
-* Usability is important because: 
-* Usability is important because:
 
-2. Say how you have addressed the implication in your project/programme
+* Usability is important because: It helps makes the program more consistant and consistancy makes it easier to learn.
+* Usability is important because: It helps correct the errors that users make, easier to correct and aviod. 
+* Usability is important because: It helps makes common errors less likely to happen. 
+* Usability is important because: It makes the application overall easier to use and learn.
 
 
+Within my program (CAS Chess Tournament) I used the implication of usability, in multiple ways, Firstly consistancy, I used this mainly, In my main game Jframe, by using buttons as the main way to naviagate the whole tournament within the game. I did this by setting each contestances name into as a button, and as a button is pressed the contestant moves on. This made my program consistant because the only way to move forward was by pressing the buttons to move forward. Therefore making it easy to learn the program. however though it was made it easier to learn the program, because the program is way to consistant, it put the program at a higher risk of getting boring.
 
+Secondly user correcting errors, I used this method, mainly in my main game jframe with the buttons, I did this by making it easier undo button click selections therefore making it easer for the user to correct accidental button presses during the tournament.
 
 
 For each point say if the thing you did was effective or not and why (i.e. reasons)
