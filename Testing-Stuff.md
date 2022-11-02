@@ -41,7 +41,7 @@
 
 ## Winner Testing
 
-![](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/TESTING/winner.png)
+![](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/TESTING/winners.png)
 
 
 
