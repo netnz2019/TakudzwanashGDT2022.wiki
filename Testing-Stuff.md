@@ -60,3 +60,16 @@
 
 
 
+***
+
+## More Name checking
+
+![](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/TESTING/namelengh.png)
+
+
+
+![](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/TESTING/namelengh.png)
+
+
+
+![](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/TESTING/namelength_1.png)
