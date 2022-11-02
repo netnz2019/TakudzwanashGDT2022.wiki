@@ -16,24 +16,13 @@ So overall I made my program more usable by following the four bullet points abo
 
 
 ## **Aesthetics**
--list why this important using bullet points (You need a few)
-* Aesthetics is important because: 
-* Aesthetics is important because: 
-* Aesthetics is important because: 
-* Aesthetics is important because: 
-* Aesthetics is important because: 
-* Aesthetics is important because: 
+
+* Aesthetics is important because: It makes the application pleasing to the eyes making it less boring.
+* Aesthetics is important because: It makes the application easier to use in some cases.
+* Aesthetics is important because: It makes the application more modern.
 
 
-2. Say how you have addressed the implication in your project/programme
-
-
-
-
-
-
-For each point say if the thing you did was effective or not and why (i.e. reasons)
-
+Within the program, I used the implication of Aesthetics, by firstly making the program easier to use and understand, by making each contestants button change colour, for example the buttons would change to green if the player had won the round and change to red if they lost the round, This made half of the program Aesthetically pleasing color-wise. And because the colors indicated whether or not a player had won the round or not, it made the program easier to understand and therefore easier to use. Secondly, Modernizing I did this by implementing dark mode into the program this made gave the program a more modern look and feel. Making it more Aesthetically pleasing to look at.
 
 
 
@@ -59,22 +48,13 @@ For each point say if the thing you did was effective or not and why (i.e. reaso
 
 
 ## **sustainability and future proofing**
--list why this important using bullet points (You need a few)
-* sustainability and future proofing is important because:
-* sustainability and future proofing is important because:
-* sustainability and future proofing is important because:
-* sustainability and future proofing is important because:
-* sustainability and future proofing is important because:
+
+* sustainability and future proofing is important because: it makes the structure of the code in the program easy to understand.
+* sustainability and future proofing is important because: it make it easier to do future updates to the program
+* sustainability and future proofing is important because: it makes the program easy to understand.
 
 
-2. Say how you have addressed the implication in your project/programme
-
-
-
-
-
-For each point say if the thing you did was effective or not and why (i.e. reasons)
-
+Within the program, I also used the implication of sustainability and future-proofing, I did this by firstly, commenting section of the programs code, E.g writing what certain aspects of the program does, Doing this made the structure of the program not only easier to understand but made the overall program code easier to understand, It's because of these things that It would make it easier to do future updates of the program. Without having to figure out what each aspect of the program does again.
 
 
 # Testing Walkthrough Video
