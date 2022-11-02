@@ -9,11 +9,6 @@
 
 Within my program (CAS Chess Tournament) I used the implication of usability, in multiple ways, Firstly consistancy, I used this mainly, In my main game Jframe, by using buttons as the main way to naviagate the whole tournament within the game. I did this by setting each contestances name into as a button, and as a button is pressed the contestant moves on. This made my program consistant because the only way to move forward was by pressing the buttons to move forward. Therefore making it easy to learn the program. however though it was made it easier to learn the program, because the program is way to consistant, it put the program at a higher risk of getting boring. Secondly user correcting errors, I used this method, mainly in my main game jframe with the buttons, I did this by making it easier undo button click selections therefore making it easer for the user to correct accidental button presses during the tournament. Thridly and final simplicity, this idea is mainly seen in the main parts of the application, for example the main game jframe, because the tournament is reliant on button clicks. it makes the application simple to use because the user only has to press buttons to achieve the overall outcome that they want to achieve. 
 
-So overall I made my program more usable by following the four bullet points above by:
-* being consistant making my main aspects of my program have buttons to keep the button theme within the whole program.
-* by making keeping the program simple, making buttons easy to naviagate.
-* by making it easy to fix common mistakes that may have been inputted in the program.
-
 
 ## **Aesthetics**
 
@@ -27,23 +22,12 @@ Within the program, I used the implication of Aesthetics, by firstly making the 
 
 
 ## **End-user considerations**
--list why this important using bullet points (You need a few)
-* End-user considerations is important because: 
-* End-user considerations is important because: 
-* End-user considerations is important because: 
-* End-user considerations is important because: 
-* End-user considerations is important because: 
 
+* End-user considerations is important because: It keeps the consumers ends at high importance.
+* End-user considerations is important because: It makes sure the consumers ideas are prioitised and implimented.
+* End-user considerations is important because: It makes sure the program does what its meant do to be able to do.
 
-2. Say how you have addressed the implication in your project/programme
-
-
-
-
-
-For each point say if the thing you did was effective or not and why (i.e. reasons)
-
-
+Within the program, I used the implication of End-user considerations, I did this by Firstly getting my stakeholder to agree with the initial designs of the program, and once she agreed, listening to the feedback of the stakeholder, wanted within the program. An example of this from the program. Is when intended to initially use Jtextfields as a way for players to progress, But the stakeholder suggested that using buttons would be a better way for the players to move around, and so I changed it from Jtextfields to buttons. Doing this made sure that the stakeholder's opinion was of high importance and that their ideas were over mine prioritized and were implemented, Doing this was effective in the program because it made the program more suited to the end user's criteria. 
 
 
 
@@ -52,7 +36,6 @@ For each point say if the thing you did was effective or not and why (i.e. reaso
 * sustainability and future proofing is important because: it makes the structure of the code in the program easy to understand.
 * sustainability and future proofing is important because: it make it easier to do future updates to the program
 * sustainability and future proofing is important because: it makes the program easy to understand.
-
 
 Within the program, I also used the implication of sustainability and future-proofing, I did this by firstly, commenting section of the programs code, E.g writing what certain aspects of the program does, Doing this made the structure of the program not only easier to understand but made the overall program code easier to understand, It's because of these things that It would make it easier to do future updates of the program. Without having to figure out what each aspect of the program does again.
 
