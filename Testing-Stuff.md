@@ -22,7 +22,7 @@
 
 ## Filename Testing
 
-![](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/TESTING/filename.png)
+![](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/TESTING/filenames.png)
 
 
 ![](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/TESTING/filename_1.png)
