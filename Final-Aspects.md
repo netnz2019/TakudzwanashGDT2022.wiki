@@ -42,4 +42,4 @@ Within the program, I also used the implication of sustainability and future-pro
 
 # Testing Walkthrough Video
 
-[PRESS ME](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[PRESS ME (CHESS TOURNAMENT VIDEO)](https://drive.google.com/file/d/1NHYEB3BOWlx3TIq-iop_xLJue8smnjV2/view?usp=share_link)
