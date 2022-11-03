@@ -10,11 +10,13 @@ The CAS chess tournament crew were in need of a new way to hold, its annual ches
 # 29th - 30th May
 ## **What I did**
 
-I had a meeting with my stakeholder about my bref.
+Today, I had a meating, with Mr Storr where we talked about me doing, a tournament program for my school, I which I agreed and later had a meeting with the CAS Chess Tournamemt Manager, who is now my stakeholder, in this meeting we discussed my brief and other aspects of the program like how it would run. And I began making my Kanban Board.
+
 
 ## Stakeholder Feedback/Meeting
 
-Had a meeting with stake holder and about the program, stake holder agreed with the bref of the program and gave me the go ahead to begin sketching out what the application should look like.
+Stakeholder gave me the Go Ahaead to start, the desgin process of the program. and wanted me to include features like loading past matches 
+and dark mode. 
 
 ![image](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Meetingandbref.png)
 
