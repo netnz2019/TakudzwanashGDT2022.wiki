@@ -7,7 +7,7 @@ The CAS chess tournament crew were in need of a new way to hold, its annual ches
 
 
 ***
-# 29th - 30th May
+# May
 ## **What I did**
 
 Today, I had a meating, with Mr Storr where we talked about me doing, a tournament program for my school, I which I agreed and later had a meeting with the CAS Chess Tournamemt Manager, who is now my stakeholder, in this meeting we discussed my brief and other aspects of the program like how it would run. And I began making my Kanban Board.
@@ -21,7 +21,7 @@ and dark mode.
 ![image](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Meetingandbref.png)
 
 ***
-# 1st - 7 June
+# June
 ## **What I did**
 
 I sketched out what the program would look like and how it would function.
@@ -30,7 +30,7 @@ I sketched out what the program would look like and how it would function.
 ![IMG_0620.HEIC](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/IMG_0620_20resized.jpg)
 
 ## Stakeholder Feedback/Meeting
-I showed the stakeholder the design the stakeholder liked the design and gave me the go ahead but had some feedback, stake holder suggested I add a save button after every round so she is confident that every round is saved, stakeholder also suggested I add a past Tormement button at the start page instead of just at the end of each tormement. 
+I showed my stakeholder my stetches the stakeholder, they liked the design and gave me the go ahead but before they gave me the green light to start programing they had some feedback, they suggested I add a save button after every round so they would be confident that every round is saved, stakeholder also suggested I add a past Tourmement button at the start page instead of just at the end of each Tourmement. 
 
 ## Trialing/Improvements
 * add a past Tormement button at the start page
@@ -38,7 +38,7 @@ I showed the stakeholder the design the stakeholder liked the design and gave me
 
 
 ***
-# 15 -  17 June
+# June
 ## **What I did**
 
 I made all the Gui elements of my program now using Netbeans Gui builder.
