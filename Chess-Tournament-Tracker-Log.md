@@ -34,14 +34,67 @@ I showed my stakeholder my stetches the stakeholder, they liked the design and g
 
 ## Trialing/Improvements
 * add a past Tormement button at the start page
-*add a save button after every round
+* add a save button after every round
 
 
-***
-# June
+# July 27th
 ## **What I did**
 
-I made all the Gui elements of my program now using Netbeans Gui builder.
+I started coding my project started out with the player class, and made all the variables within that class.
+
+## Stakeholder Feedback/Meeting
+
+Me and the stakeholder had a meeting on the final features they wanted in the application before I completed the player class varibles. The stakeholder requested to have chess game duration, and a feature that holds the number of moves untill player wins. 
+
+Feedback #1
+
+Add chess game duration. 
+
+Feedback #2
+
+Add number of moves till victory veriable.
+
+Improvement #1
+I Added chess game duration variable player class.
+
+Improvement #2
+I Added number of moves till victory variable in the player class.
+
+
+Testing # 1
+
+All variables caused no errors and were all the right format.
+
+## UPDATE IMAGES
+![step1](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Screenshot%202022-07-27%20212913.png)
+![step2](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Screenshot%202022-07-27%20213805.png)
+
+***
+
+# July 28th
+## **What I did**
+
+I contiuned coding my project and began coding my Mainclass by adding a function that saves Arraylist into a file.
+
+## Stakeholder Feedback/Meeting
+
+NO MEETING.
+
+Improvement #1
+function that saves Arraylist into a file.
+
+
+Testing # 1
+
+All saving function works without creating errors.
+
+***
+
+
+# AUG 17 - SEP 11
+## **What I did**
+
+I made all the GUI elements of my program now using Netbeans GUI builder. I made the GUI for First Round Frame, and the home page.
 
 ## Stakeholder Feedback/Meeting
 Stakeholder what the UI looked like and suggested some ideas.
@@ -71,41 +124,6 @@ Added a past games button on home screen which will just read past files and sho
 ![home](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Homepage.png)
 ![page1](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/round1.png)
 
-
-# 20 -  22 June
-## **What I did**
-
-I started coding my project started out with the player class, and made all the variables within that class.
-
-## Stakeholder Feedback/Meeting
-
-Me and the stakeholder had a meeting on the final features they wanted in the application before I completed the player class varibles.
-
-Feedback #1
-
-Add chess game duration. 
-
-Feedback #2
-
-Add number of moves till victory veriable.
-
-## Trialing/Improvements
-Make a note of which parts were improved by changing them to suit your stakeholder feedback
-
-Improvement #1
-Added chess game duration veriable.
-
-Improvement #2
-Added number of moves till victory variable.
-
-
-Testing # 1
-
-All veribles seemed to not cause any errors and were all the right format.
-
-## UPDATE IMAGES
-![step1](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Screenshot%202022-07-27%20212913.png)
-![step2](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/Screenshot%202022-07-27%20213805.png)
 
 
 # 24 -  29 June
