@@ -273,5 +273,5 @@ File opening on past matches.
 ![update](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/pastmatches.png)
 
 ## KANBAN UPDATE
-
+![..](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/KAN.png)
 ***
