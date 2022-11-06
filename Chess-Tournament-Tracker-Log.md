@@ -276,6 +276,6 @@ File opening on past matches.
 ![..](https://github.com/netnz2019/TakudzwanashGDT2022/blob/main/KAN.png)
 ***
 
-# ** Summary:**
+# Summary:
 
 The Tools, I used were GitHub, Netbeans, and image resizer. GitHub Desktop made it easy to save my project and decreased the chances of me completely losing my whole project if I were to forget to save it. It also helped me transfer my project from one to device to another, which made it easier to work from anywhere. Netbeans made it easy to make the GUI aspects of my program, GUI that would usually take 2-3 days to make I was able to make in 2-3 hours. I used image resizer to resize the images that I was going to put in my GitHub Wiki page.
